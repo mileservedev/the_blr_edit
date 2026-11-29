@@ -15,7 +15,7 @@
   "dependencies": {
     "@supabase/supabase-js": "^2.116.0",
     "express": "^5.1.0",
-    "express-rate-limit": "^8.0.0",
+    "express-rate-limit": "^8.7.5",
     "file-type": "^21.0.0",
     "helmet": "^8.1.0",
     "multer": "^2.5.0"
